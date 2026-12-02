@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bookshelf App</title>
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="main.js"></script>
+</head>
+
+<body>
+    <div class="main-cont">
+        <header class="header">
+            <h1>Bookshelf App</h1>
+            <button class="toggle-mode" aria-label="Toggle dark/light mode">
+                <i class="ri-moon-line"></i>
+            </button>
+        </header>
+
+        <div class="form-sec">
+            <div class="search-cont">
+                <h2 class="title">Cari Buku</h2>
+                <form id="search-bar" action="" method="post">
+                    <div class="form-group">
+                        <input type="text" name="search-input" id="search-input" placeholder="">
+                        <label for="search-input">Cari Buku</label>
+                    </div>
+                    <div class="search-btm">
+                        <button type="reset" class="reset-btn"><i class='ri-reset-left-line'></i></button>
+                        <button type="submit" class="search-btn"><i class='ri-search-line'></i></button> 
+                    </div>
+                </form>
+            </div>
+            <div class="form-cont">
+                <h2 class="title">Masukkan Buku Baru</h2>
+                <form id="input-data-buku" action="" method="post">
+                    <div class="form-group">
+                        <input type="text" name="judul" id="judul" placeholder="" required data-testid="bookFormTitleInput">
+                        <label for="judul">Judul</label>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <input type="text" name="penulis" id="penulis" placeholder="" required data-testid="bookFormAuthorInput">
+                            <label for="penulis">Penulis</label>
+                        </div>
+                        <div class="form-group">
+                            <input type="number" name="tahun" id="tahun" placeholder="" required data-testid="bookFormYearInput">
+                            <label for="tahun">Tahun</label>
+                        </div>
+                    </div>
+
+                    <div class="form-action">
+                        <div class="check">
+                            <input type="checkbox" name="book-status" id="book-status" placeholder="">
+                            <label for="book-status">Sudah selesai dibaca</label>
+                        </div>
+                        <button type="submit" class="submit-btn">Simpan</button>
+                    </div>
+                    
+                </form>
+            </div>
+        </div>
+
+        <section>
+            <div class="list-cont">
+                <div class="left-panel">
+                    <h2 class="title">Belum Selesai Dibaca</h2>
+                    <div id="incompleteBookList" data-testid="incompleteBookList">
+                        <div data-bookid="123123123" data-testid="bookItem">
+                            <h3 data-testid="bookItemTitle">Judul Buku 1</h3>
+                                <p data-testid="bookItemAuthor">Penulis: Penulis Buku 1</p>
+                                <p data-testid="bookItemYear">Tahun: 2030</p>
+                            <div>
+                                <button data-testid="bookItemIsCompleteButton">Selesai dibaca</button>
+                                <button data-testid="bookItemDeleteButton">Hapus Buku</button>
+                                <button data-testid="bookItemEditButton">Edit Buku</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="right-panel">
+                    <h2 class="title">Selesai dibaca</h2>
+                    <div id="completeBookList" data-testid="completeBookList">
+                        <div data-bookid="456456456" data-testid="bookItem">
+                            <h3 data-testid="bookItemTitle">Judul Buku 2</h3>
+                                <p data-testid="bookItemAuthor">Penulis: Penulis Buku 2</p>
+                                <p data-testid="bookItemYear">Tahun: 2030</p>
+                            <div>
+                              <button data-testid="bookItemIsCompleteButton">Selesai dibaca</button>
+                              <button data-testid="bookItemDeleteButton">Hapus Buku</button>
+                              <button data-testid="bookItemEditButton">Edit Buku</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+</body>
+
+</html>
